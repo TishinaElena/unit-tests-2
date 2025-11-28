@@ -1,0 +1,21 @@
+import sortHeroes from '../src/app';
+
+describe('sortHeroes', () => {
+  test('sorting heroes by health', () => {
+    const input = [
+      { name: 'мечник', health: 10 },
+      { name: 'маг', health: 100 },
+      { name: 'лучник', health: 80 },
+    ];
+
+    const expected = [
+      { name: 'маг', health: 100 },
+      { name: 'лучник', health: 80 },
+      { name: 'мечник', health: 10 },
+    ];
+
+    const result = sortHeroes(input);
+
+    expect(result).toEqual(expected);
+  });
+});
